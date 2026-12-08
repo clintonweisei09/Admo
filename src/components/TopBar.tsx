@@ -36,7 +36,7 @@ export function TopBar({
   userRole,
   theme,
   onToggleTheme,
-  siteMetrics,
+  siteMetrics = { totalVisitors: 0, totalViews: 0 },
   onOpenMobileNav,
   onSignOut,
 }: TopBarProps) {

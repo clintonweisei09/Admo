@@ -473,8 +473,7 @@ function MegaManagerShell() {
             userRole={effectiveRole}
             theme={theme}
             onToggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
-            envFilter={envFilter}
-            onChangeEnvFilter={setEnvFilter}
+            siteMetrics={{ totalVisitors: 0, totalViews: 0 }}
             onOpenMobileNav={() => setMobileNavOpen(true)}
             onSignOut={() => void signOutUser()}
           />
